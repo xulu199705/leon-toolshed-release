@@ -1,6 +1,6 @@
 # 中文 Git 提交
 
-[安装与升级](../../README.zh-CN.md) · [git-commit-zh 0.1.0](.codex-plugin/plugin.json) · [提交规则](git-commit-zh/SKILL.md)
+[安装与升级](../../README.md) · [git-commit-zh 0.1.0](.codex-plugin/plugin.json) · [提交规则](git-commit-zh/SKILL.md)
 
 这个 Skill 根据 Git 暂存区起草中文提交信息，也能复核已有提交。安装后无需配置。在目标 Git 工作树中新开 Codex 会话，选择 `$git-commit-zh:git-commit-zh`。
 

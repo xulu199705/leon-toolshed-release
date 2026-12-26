@@ -1,12 +1,12 @@
 # 开发生命周期管理
 
-[安装与升级](../../README.zh-CN.md) · [dev-lifecycle-mgmt 0.3.0](plugin/plugin.json)
+[安装与升级](../../README.md) · [dev-lifecycle-mgmt 0.3.0](plugin/plugin.json)
 
 用 `project-cleanup` 盘点已有项目。需要跨会话继续工作时，Codex 可以记录目标、进展和待办。普通任务无需登记。
 
 ## 启用与验证
 
-1. 按[安装指南](../../README.zh-CN.md)安装插件。确认运行 Codex 的环境能找到 Git 和 Node.js 24。运行 `node -e "require('node:sqlite')"` 检查 SQLite 支持，无需安装 npm 依赖。
+1. 按[安装指南](../../README.md)安装插件。确认运行 Codex 的环境能找到 Git 和 Node.js 24。运行 `node -e "require('node:sqlite')"` 检查 SQLite 支持，无需安装 npm 依赖。
 2. 在 `/hooks` 或 Codex 的 Hooks 设置中，对照 [hooks.json](plugin/hooks/hooks.json) 审核 `SessionStart`、`UserPromptSubmit`、`Interrupt`、`Stop` 和 `SessionEnd`。它们通过 Node.js 调用 [hook.cjs](plugin/scripts/hook.cjs)。确认来源和命令可信后再启用。
 3. 在目标项目新开会话，确认能选择 [project-cleanup](plugin/skills/project-cleanup/SKILL.md)，且 [lifecycle MCP 服务](plugin/mcp.json)列出 8 个 `lifecycle_*` 工具。试用以下只读请求。
 
