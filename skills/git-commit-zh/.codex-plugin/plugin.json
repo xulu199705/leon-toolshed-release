@@ -1,10 +1,13 @@
 {
   "name": "git-commit-zh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "根据 Git 暂存区生成中文提交信息，复核已有提交，按明确授权执行本地提交。",
   "skills": "./git-commit-zh/",
   "interface": {
     "displayName": "中文 Git 提交",
+    "logo": "./assets/git-commit-zh.png",
+    "composerIcon": "./assets/git-commit-zh.png",
+    "brandColor": "#C3341F",
     "shortDescription": "编写和检查中文 Git 提交信息",
     "category": "Developer Tools",
     "defaultPrompt": [

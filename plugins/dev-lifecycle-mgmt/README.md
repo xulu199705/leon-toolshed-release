@@ -1,6 +1,8 @@
 # 开发生命周期管理
 
-[安装与升级](../../README.md) · [dev-lifecycle-mgmt 0.3.0](plugin/plugin.json)
+<img src="plugin/assets/lifecycle.png" width="72" height="72" alt="开发生命周期管理插件图标">
+
+[安装与升级](../../README.md) · [dev-lifecycle-mgmt 0.3.1](plugin/plugin.json)
 
 用 `project-cleanup` 盘点已有项目。需要跨会话继续工作时，Codex 可以记录目标、进展和待办。普通任务无需登记。
 

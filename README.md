@@ -1,13 +1,15 @@
 # Leon Toolshed Release
 
+<a href=".agents/plugins/marketplace.json"><img src="assets/logo.png" width="88" height="88" alt="Leon Toolshed Release 插件市场"></a>
+
 [添加市场](#通过-github-添加市场推荐) · [安装与验证](#安装并验证插件) · [升级](#升级) · [本地安装](#本地安装备选) · [卸载](#卸载插件) · [更新记录](CHANGELOG.md)
 
 这里提供两个可以单独安装的 Codex 插件。推荐直接用 GitHub 链接添加市场，由 Codex 管理仓库副本，无需手动克隆。
 
 | 插件 | 用途 | 额外依赖 |
 | --- | --- | --- |
-| [开发生命周期管理](plugins/dev-lifecycle-mgmt/README.md)（`dev-lifecycle-mgmt` 0.3.0） | 盘点可清理的文件，跨会话继续未完成的工作 | 支持 Hooks 和 MCP 的 Codex，`PATH` 中有 Node.js 24（含 `node:sqlite`） |
-| [中文 Git 提交](skills/git-commit-zh/README.md)（`git-commit-zh` 0.1.0） | 根据暂存区起草中文提交信息，复核已有提交 | 无 |
+| [开发生命周期管理](plugins/dev-lifecycle-mgmt/README.md)（`dev-lifecycle-mgmt` 0.3.1） | 盘点可清理的文件，跨会话继续未完成的工作 | 支持 Hooks 和 MCP 的 Codex，`PATH` 中有 Node.js 24（含 `node:sqlite`） |
+| [中文 Git 提交](skills/git-commit-zh/README.md)（`git-commit-zh` 0.1.1） | 根据暂存区起草中文提交信息，复核已有提交 | 无 |
 
 ## 通过 GitHub 添加市场（推荐）
 
@@ -89,3 +91,9 @@ codex plugin marketplace add .
 codex plugin remove dev-lifecycle-mgmt@leon-toolshed-release
 codex plugin remove git-commit-zh@leon-toolshed-release
 ```
+
+## AI 协作
+
+Codex 根据维护者的设计建议制作了仓库与市场共用的标识和两款插件的图标，协助更新安装指南，并验证了插件安装。
+
+Based on the maintainer’s suggestions, Codex created the shared repository and marketplace logo and both plugin icons. It also helped update the installation guide and verified that both plugins install successfully.
