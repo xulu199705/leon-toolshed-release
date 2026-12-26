@@ -1,6 +1,6 @@
 # 开发生命周期管理
 
-[安装与更新](../../README.zh-CN.md) · [dev-lifecycle-mgmt 0.3.0](plugin/plugin.json) · [English](README.en-US.md)
+[安装与升级](../../README.zh-CN.md) · [dev-lifecycle-mgmt 0.3.0](plugin/plugin.json)
 
 用 `project-cleanup` 盘点已有项目。需要跨会话继续工作时，Codex 可以记录目标、进展和待办。普通任务无需登记。
 
@@ -44,7 +44,9 @@ $dev-lifecycle-mgmt:project-cleanup 只读盘点当前项目的构建产物。
 - 首次登记时创建 `.dev-lifecycle/state.sqlite3`。在同步或打包时排除 `.dev-lifecycle/`，记录中不要写入凭据、源码或原始日志。
 - Hook 提供的 `context` 含项目路径、会话和轮次信息。请勿分享该值或 `PLUGIN_DATA` 中的 `context.key`。
 
-要只读查询指定项目的记录，在本仓库根目录运行下列 PowerShell 命令。`--root` 仅在本次查询中覆盖自动定位和 `DEV_LIFECYCLE_ROOT` 设置。请在本地核对输出的 `root` 和 `result`。
+通过 GitHub 添加市场后，直接在目标项目中用上面的 `lifecycle_list` 示例查询记录即可。
+
+如果本地有本仓库的副本，也可以在仓库根目录运行以下 PowerShell 命令，只读查询指定项目。`--root` 仅在本次查询中覆盖自动定位和 `DEV_LIFECYCLE_ROOT` 设置。请在本地核对输出的 `root` 和 `result`。
 
 ```powershell
 $project = Read-Host '项目根目录的绝对路径'
