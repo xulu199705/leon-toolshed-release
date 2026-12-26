@@ -1,0 +1,15 @@
+{
+  "name": "git-commit-zh",
+  "version": "0.1.0",
+  "description": "根据 Git 暂存区生成中文提交信息，复核已有提交，按明确授权执行本地提交。",
+  "skills": "./git-commit-zh/",
+  "interface": {
+    "displayName": "中文 Git 提交",
+    "shortDescription": "编写和检查中文 Git 提交信息",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "根据暂存区生成一条中文提交信息，不改动暂存区，不执行提交。",
+      "只读复核最近一次提交，核对标题和正文是否准确描述了实际改动。"
+    ]
+  }
+}

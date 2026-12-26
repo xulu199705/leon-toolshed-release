@@ -1,0 +1,32 @@
+{
+  "name": "leon-toolshed-release",
+  "interface": {
+    "displayName": "Leon Toolshed Release"
+  },
+  "plugins": [
+    {
+      "name": "dev-lifecycle-mgmt",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dev-lifecycle-mgmt/plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "git-commit-zh",
+      "source": {
+        "source": "local",
+        "path": "./skills/git-commit-zh"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
