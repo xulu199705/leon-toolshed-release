@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-28 仓库许可
+
+- [许可声明](LICENSE)覆盖全部提交，包括添加许可证之前的历史版本。软件采用 AGPL-3.0-only，Skill 指令、文档和图形采用 CC BY-SA 4.0。新增 [lowRISC 来源和许可说明](THIRD_PARTY_NOTICES.md)。插件版本和安装方式保持不变。
+
 ## rtl-coding 1.6.0
 
 - 首次提供 RTL Coding 插件。8 个 Skill 覆盖微架构、定点运算、寄存器、RTL 编码、CDC/RDC、Xilinx FPGA、功能验证和仿真。

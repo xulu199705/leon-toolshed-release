@@ -2,7 +2,7 @@
 
 <a href=".agents/plugins/marketplace.json"><img src="assets/logo.png" width="88" height="88" alt="Leon Toolshed Release 插件市场"></a>
 
-[添加市场](#通过-github-添加市场推荐) · [安装与验证](#安装并验证插件) · [升级](#升级) · [本地安装](#本地安装备选) · [卸载](#卸载插件) · [更新记录](CHANGELOG.md)
+[添加市场](#通过-github-添加市场推荐) · [安装与验证](#安装并验证插件) · [升级](#升级) · [本地安装](#本地安装备选) · [卸载](#卸载插件) · [更新记录](CHANGELOG.md) · [许可与历史版本](#许可与历史版本)
 
 这里提供三个可以单独安装的 Codex 插件。推荐直接用 GitHub 链接添加市场，由 Codex 管理仓库副本，无需手动克隆。
 
@@ -95,6 +95,21 @@ codex plugin remove dev-lifecycle-mgmt@leon-toolshed-release
 codex plugin remove git-commit-zh@leon-toolshed-release
 codex plugin remove rtl-coding@leon-toolshed-release
 ```
+
+## 许可与历史版本
+
+[许可声明](LICENSE)覆盖本仓库自首个提交 `9d10484` 起的**所有 Git 提交**，包括添加许可证之前的全部内容。即使旧版本没有 `LICENSE` 文件，也可从本声明发布之日起按以下条款使用该版本中本项目有权许可的内容。
+
+| 内容 | 适用许可 | 修改后如何共享 |
+| --- | --- | --- |
+| MCP 服务、Hooks、脚本、独立的 SystemVerilog 源文件、插件及市场配置 | [AGPL-3.0-only](LICENSES/AGPL-3.0-only.txt) | 分发修改版时按 AGPLv3 授权并按规定提供对应源码。即使没有分发副本，也须向所有通过网络与修改版远程交互的用户提供醒目的入口，供其免费获取该版本的对应源码。 |
+| Skill 指令、参考资料、Markdown 文档及其中的示例、标识和图标 | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) | 公开分享改编作品时保留署名，附许可链接并说明修改。改编贡献须按相同或兼容的许可共享。 |
+
+两类许可均允许商业使用，作者不要求支付许可费或分享收益。仅用工具生成或审查独立的 RTL，不会自动改变该 RTL 的许可。直接复制或改编随附的代码或文档时，请核对相应条款。
+
+第三方材料保留原许可。RTL Coding 参考的 lowRISC 风格指南、OpenTitan 和 Doris 见[第三方来源与许可](THIRD_PARTY_NOTICES.md)。
+
+本项目按原样提供。请自行评估使用和修改的风险。在适用法律允许的范围内，作者不提供担保，责任限制详见 AGPLv3 第 15 至 17 条和 CC BY-SA 4.0 第 5 条。
 
 ## AI 协作
 

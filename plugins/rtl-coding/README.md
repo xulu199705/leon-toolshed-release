@@ -4,6 +4,12 @@
 
 [RTL Coding 1.6.0](skills/.codex-plugin/plugin.json) 提供 8 个可分别调用的 Skill。可以从一段 RTL、一张寄存器表或一份仿真日志开始，也可以让多个 Skill 围绕同一接口完成设计、审查与验证。
 
+## 许可与来源
+
+独立的 Python 脚本和 [SystemVerilog 检查器](skills/rtl-verification/assets/ordered_stream_checker.sv)采用 [AGPL-3.0-only](../../LICENSES/AGPL-3.0-only.txt)。Skill 指令和参考文档采用 [CC BY-SA 4.0](../../LICENSES/CC-BY-SA-4.0.txt)。[许可声明](../../LICENSE)也覆盖添加许可证之前的提交。
+
+本插件参考了 lowRISC 的 Verilog 和设计验证风格指南，以及 OpenTitan 和 Doris 的工程资料。原材料保留各自的许可，详见[第三方来源、改编说明与署名](../../THIRD_PARTY_NOTICES.md)。
+
 ## 安装与更新
 
 首次使用时，按[市场指南](../../README.md#通过-github-添加市场推荐)添加 **Leon Toolshed Release**。已添加该市场的用户可先[升级市场](../../README.md#升级)。在 Codex 插件页面选择 **RTL Coding** 并安装，或运行以下命令。
