@@ -1,5 +1,10 @@
 # 更新记录
 
+## rtl-coding 1.6.0
+
+- 首次提供 RTL Coding 插件。8 个 Skill 覆盖微架构、定点运算、寄存器、RTL 编码、CDC/RDC、Xilinx FPGA、功能验证和仿真。
+- 随附定点参考模型和有序流检查器，可用 QuestaSim 运行、重放和回归测试。Python 脚本需要 Python 3.10 或更高版本。仅做设计和审查时无需安装仿真器。详见[安装与更新](plugins/rtl-coding/README.md#安装与更新)。
+
 ## dev-lifecycle-mgmt 0.3.1
 
 - 新增中文显示名称「开发生命周期管理」和循环箭头图标。已有项目记录可继续使用，无需迁移。

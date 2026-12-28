@@ -4,12 +4,13 @@
 
 [添加市场](#通过-github-添加市场推荐) · [安装与验证](#安装并验证插件) · [升级](#升级) · [本地安装](#本地安装备选) · [卸载](#卸载插件) · [更新记录](CHANGELOG.md)
 
-这里提供两个可以单独安装的 Codex 插件。推荐直接用 GitHub 链接添加市场，由 Codex 管理仓库副本，无需手动克隆。
+这里提供三个可以单独安装的 Codex 插件。推荐直接用 GitHub 链接添加市场，由 Codex 管理仓库副本，无需手动克隆。
 
 | 插件 | 用途 | 额外依赖 |
 | --- | --- | --- |
 | [开发生命周期管理](plugins/dev-lifecycle-mgmt/README.md)（`dev-lifecycle-mgmt` 0.3.1） | 盘点可清理的文件，跨会话继续未完成的工作 | 支持 Hooks 和 MCP 的 Codex，`PATH` 中有 Node.js 24（含 `node:sqlite`） |
 | [中文 Git 提交](skills/git-commit-zh/README.md)（`git-commit-zh` 0.1.1） | 根据暂存区起草中文提交信息，复核已有提交 | 无 |
+| [RTL Coding](plugins/rtl-coding/README.md)（`rtl-coding` 1.6.0） | 设计和审查 RTL，编写自检测试，运行或重放仿真 | 随附脚本需 Python 3.10+，运行 QuestaSim 仿真需相应工具和许可 |
 
 ## 通过 GitHub 添加市场（推荐）
 
@@ -41,11 +42,12 @@ codex plugin marketplace add https://github.com/xulu199705/leon-toolshed-release
 codex plugin list --marketplace leon-toolshed-release --available --json
 ```
 
-按需执行安装命令。第一行安装开发生命周期管理，第二行安装中文 Git 提交。
+只运行需要安装的插件所对应的命令。
 
 ```sh
 codex plugin add dev-lifecycle-mgmt@leon-toolshed-release
 codex plugin add git-commit-zh@leon-toolshed-release
+codex plugin add rtl-coding@leon-toolshed-release
 ```
 
 运行以下命令，在 `installed` 中核对插件名和 `version`，确认 `enabled` 为 `true`。
@@ -56,6 +58,7 @@ codex plugin list --marketplace leon-toolshed-release --json
 
 - **开发生命周期管理**需先[审核 5 个 Hook 并检查 MCP 服务](plugins/dev-lifecycle-mgmt/README.md#启用与验证)。仅查询工作列表时，空项目不会创建状态库。
 - **中文 Git 提交**无需额外配置。可用[只读示例](skills/git-commit-zh/README.md#先核对范围)检查最近一次提交，或根据已暂存的差异起草提交信息。
+- **RTL Coding** 可用[只读示例](plugins/rtl-coding/README.md#验证安装)核对定点累加位宽，并检查 8 个 Skill 是否可选。运行仿真前请先[配置工具](plugins/rtl-coding/README.md#依赖与配置)。
 
 安装完成后，在目标项目中新开会话验证。
 
@@ -90,10 +93,11 @@ codex plugin marketplace add .
 ```sh
 codex plugin remove dev-lifecycle-mgmt@leon-toolshed-release
 codex plugin remove git-commit-zh@leon-toolshed-release
+codex plugin remove rtl-coding@leon-toolshed-release
 ```
 
 ## AI 协作
 
-Codex 根据维护者的设计建议制作了仓库与市场共用的标识和两款插件的图标，协助更新安装指南，并验证了插件安装。
+Codex 根据维护者的建议制作了仓库标识和插件图标，协助编写 RTL Skill 指令、定点参考模型和流接口检查器，并更新了安装指南、验证了插件安装。
 
-Based on the maintainer’s suggestions, Codex created the shared repository and marketplace logo and both plugin icons. It also helped update the installation guide and verified that both plugins install successfully.
+Following the maintainer’s guidance, Codex created the repository logo and plugin icons, helped write the RTL skill instructions, fixed-point reference model and stream checker, updated the installation guide, and verified plugin installation.

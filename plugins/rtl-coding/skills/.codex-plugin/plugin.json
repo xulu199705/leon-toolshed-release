@@ -1,0 +1,30 @@
+{
+  "name": "rtl-coding",
+  "version": "1.6.0",
+  "description": "设计和审查 RTL 微架构、定点运算与寄存器接口，按项目规范编写 Verilog-2001 和 SystemVerilog，核对 CDC/RDC 与 Xilinx 实现，构建自检测试并用 QuestaSim 仿真和重放。",
+  "keywords": ["rtl", "verilog", "systemverilog", "generate", "ready-valid", "axi4-stream", "axi4-lite", "fpga", "asic", "cdc", "rdc", "xilinx", "vivado", "xpm", "xdc", "simulation", "questasim", "regression", "verification", "testbench", "microarchitecture", "fixed-point", "registers", "csr", "mmio"],
+  "skills": [
+    "./rtl-coding-style/",
+    "./rtl-cdc-rdc/",
+    "./rtl-xilinx-fpga/",
+    "./rtl-sim/",
+    "./rtl-verification/",
+    "./rtl-microarchitecture/",
+    "./rtl-fixed-point/",
+    "./rtl-registers/"
+  ],
+  "interface": {
+    "displayName": "RTL Coding",
+    "logo": "./assets/rtl-coding.png",
+    "composerIcon": "./assets/rtl-coding.png",
+    "brandColor": "#552ECD",
+    "shortDescription": "RTL 微架构、定点、寄存器、编码、跨域、Xilinx 实现与功能验证",
+    "longDescription": "从微架构预算、定点格式和软件可见寄存器设计到 RTL 编写、审查与重构，按需选用八个 Skill。核对 AXI 握手、CDC/RDC、Xilinx 原语、IP 和 Vivado 报告。把行为要求转成激励、独立检查器和覆盖目标，使用 QuestaSim 仿真、判读日志、重放及回归。区分检查命中、功能结果与物理实现证据。",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "评估当前流水的吞吐、延迟和反压所需容量，列出逐拍轨迹，核对 Xilinx FIFO 配置与跨域恢复条件。",
+      "只读核对控制寄存器里的定点系数编码、软件更新顺序、目标域生效边界和乘加误差。",
+      "为当前流接口设计包尾停顿和恢复的自检用例，给出独立判据、覆盖目标和可交给 QuestaSim 的运行计划，暂不运行。"
+    ]
+  }
+}
